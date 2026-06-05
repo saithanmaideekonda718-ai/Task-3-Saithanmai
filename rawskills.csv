@@ -1,0 +1,11 @@
+job_role,skills
+Frontend Developer,"html, css, javascript, react, typescript, ui, responsive, design"
+Backend Developer,"python, java, nodejs, sql, rest, api, databases, server"
+Full Stack Developer,"html, css, javascript, react, nodejs, python, sql, mongodb"
+Data Scientist,"python, machine_learning, statistics, pandas, numpy, sql, data_analysis"
+ML Engineer,"python, tensorflow, pytorch, deep_learning, neural_networks, algorithms"
+DevOps Engineer,"aws, docker, kubernetes, linux, ci_cd, git, automation, cloud"
+Cloud Architect,"aws, azure, cloud, infrastructure, networking, security, devops"
+Cybersecurity Analyst,"networking, security, linux, firewalls, ethical_hacking, encryption"
+Mobile Developer,"android, ios, flutter, react_native, java, swift, mobile"
+Database Administrator,"sql, mysql, postgresql, mongodb, database, optimization, backup"
